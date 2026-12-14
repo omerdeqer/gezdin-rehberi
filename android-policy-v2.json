@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 2,
+  "enabled": true,
+  "appliesFromVersionCode": 32,
+  "minimumVersionCode": 33,
+  "latestVersionCode": 33,
+  "versionName": "0.3.9",
+  "versionLabel": "0.3.9 beta",
+  "downloadUrl": "https://github.com/omerdeqer/gezdin-rehberi/releases/download/v0.3.9-beta/gezgin-rehberi-0.3.9-beta.apk",
+  "sha256": "b23ba7a3c57fe9729841f91fed93b5b690d823e5c6b303efb20ce8cda0262c0f",
+  "issuedAt": "2026-12-14T22:15:00Z",
+  "expiresAt": "2026-12-15T22:05:00Z"
+}
